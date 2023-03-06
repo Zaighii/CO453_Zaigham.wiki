@@ -49,7 +49,7 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://user-images.githubusercontent.com/126190452/223142502-7b565871-2231-4467-89e3-9083fe6390f2.PNG)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
@@ -71,24 +71,24 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560  | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0  | |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69  | |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.5 | |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| repeat | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | repeat  | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | repeat | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
+1. Improvement, Extension or limitation: *We can add more units to find their values*
+2. Improvement, Extension or limitation: *we can make the app fast by adding the advanced code*
+3. Improvement, Extension or limitation 
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
